@@ -8,6 +8,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Data\example.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Data\example.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\BookClub.BusinessEntity\BookClub.BusinessEntity.csproj" />
     <ProjectReference Include="..\BookClub.BusinessLogic\BookClub.BusinessLogic.csproj" />
     <ProjectReference Include="..\BookClub.DataAccess\BookClub.DataAccess.csproj" />

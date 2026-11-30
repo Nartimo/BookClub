@@ -13,7 +13,7 @@ namespace BookClub.BusinessEntity.Entities
         public string Description { get; }
         public Category Category { get; }
         public Member Leader { get; }
-        public IReadOnlyCollection<Member> Members => members.ToList();
+        public IReadOnlyCollection<Member> Members => members.ToList().AsReadOnly();
         public bool Active { get; private set; }
 
         public Club(
